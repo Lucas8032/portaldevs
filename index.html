@@ -1,247 +1,842 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Idirlei Candido Mauro</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-body {
-    margin: 0;
-    font-family: "Segoe UI", Arial, sans-serif;
-    background: #f4f6f9;
-    color: #333;
-}
+  <title>Idirlei Candido Mauro | Obras de Alvenaria</title>
 
-header {
-    background: linear-gradient(135deg, #0a2a4f, #154a8a);
-    padding: 25px 40px;
-    color: #fff;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+  <meta name="description"
+    content="Idirlei Candido Mauro - Obras de alvenaria em Porto Alegre, Rio Grande do Sul. Empresa ativa desde 2023.">
 
-header h1 {
-    margin: 0;
-    font-size: 26px;
-    font-weight: 600;
-    letter-spacing: 1px;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
 
-nav a {
-    color: #fff;
-    margin-left: 25px;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 500;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-.hero {
-    padding: 100px 20px;
-    text-align: center;
-    background: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd') center/cover no-repeat;
-    color: #fff;
-}
+    body {
+      background: #f5f6f7;
+      color: #20252b;
+    }
 
-.hero h2 {
-    font-size: 40px;
-    font-weight: 700;
-    text-shadow: 0 3px 8px rgba(0,0,0,0.4);
-}
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
 
-.hero p {
-    font-size: 20px;
-    margin-top: 15px;
-    text-shadow: 0 2px 6px rgba(0,0,0,0.4);
-}
+    .navbar {
+      max-width: 1180px;
+      height: 74px;
+      margin: auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
 
-section {
-    max-width: 1100px;
-    margin: 60px auto;
-    padding: 40px;
-    background: #fff;
-    border-radius: 12px;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
-}
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #252b31;
+      font-size: 18px;
+      font-weight: 700;
+    }
 
-h2 {
-    color: #0a2a4f;
-    font-size: 28px;
-    margin-bottom: 15px;
-}
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 9px;
+      background: #d88620;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 21px;
+    }
 
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
-    margin-top: 20px;
-}
+    nav {
+      display: flex;
+      gap: 25px;
+    }
 
-.card {
-    background: #f9fbfd;
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #e3e9f0;
-    transition: 0.2s;
-}
+    nav a {
+      text-decoration: none;
+      color: #59616a;
+      font-size: 14px;
+      font-weight: 600;
+    }
 
-.card:hover {
-    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
-    transform: translateY(-4px);
-}
+    nav a:hover {
+      color: #c57418;
+    }
 
-.card h3 {
-    color: #154a8a;
-}
+    .hero {
+      min-height: 520px;
+      display: flex;
+      align-items: center;
 
-footer {
-    background: #0a2a4f;
-    padding: 25px;
-    color: #fff;
-    text-align: center;
-    margin-top: 60px;
-}
+      background:
+        linear-gradient(
+          rgba(25, 29, 33, .76),
+          rgba(25, 29, 33, .78)
+        ),
+        url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=80")
+        center/cover;
+    }
 
-footer a {
-    color: #79b8ff;
-    text-decoration: none;
-}
-</style>
+    .hero-content {
+      width: 1180px;
+      max-width: 100%;
+      margin: auto;
+      padding: 80px 20px;
+      color: #fff;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 9px 15px;
+      border-radius: 30px;
+      background: rgba(216,134,32,.2);
+      border: 1px solid rgba(255,255,255,.25);
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      max-width: 800px;
+      font-size: 50px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 690px;
+      color: #e8eaec;
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 8px;
+      background: #d88620;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .button:hover {
+      background: #bd7016;
+    }
+
+    section {
+      max-width: 1180px;
+      margin: auto;
+      padding: 75px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title span {
+      color: #c57418;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .section-title h2 {
+      margin-top: 10px;
+      color: #252b31;
+      font-size: 34px;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about-image {
+      height: 370px;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-text h2 {
+      font-size: 32px;
+      margin-bottom: 18px;
+    }
+
+    .about-text p {
+      color: #68717a;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .company-info {
+      margin-top: 25px;
+      padding: 20px;
+      background: #f0f1f2;
+      border-radius: 12px;
+      border-left: 4px solid #d88620;
+    }
+
+    .company-info div {
+      margin-bottom: 10px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .company-info div:last-child {
+      margin-bottom: 0;
+    }
+
+    .services {
+      max-width: none;
+      background: #fff;
+    }
+
+    .services-inner {
+      max-width: 1180px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e4e6e8;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,.09);
+    }
+
+    .card-image {
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .card-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 22px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      font-size: 19px;
+      color: #292f35;
+    }
+
+    .card-content p {
+      color: #68717a;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .highlight {
+      background: #252b31;
+      color: #fff;
+      border-radius: 18px;
+      padding: 45px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .highlight h2 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .highlight p {
+      color: #d8dde1;
+      line-height: 1.6;
+    }
+
+    /* POLÍTICA DE PRIVACIDADE */
+
+    .privacy {
+      max-width: none;
+      background: #fff;
+      border-top: 1px solid #e3e5e7;
+      border-bottom: 1px solid #e3e5e7;
+    }
+
+    .privacy-content {
+      max-width: 950px;
+      margin: auto;
+    }
+
+    .privacy-content h2 {
+      color: #252b31;
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .privacy-update {
+      color: #68717a;
+      font-size: 13px;
+      margin-bottom: 35px;
+    }
+
+    .privacy-content h3 {
+      color: #c57418;
+      font-size: 20px;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+
+    .privacy-content p {
+      color: #59636c;
+      font-size: 15px;
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+
+    .privacy-box {
+      margin-top: 30px;
+      padding: 20px;
+      border-radius: 10px;
+      background: #f0f1f2;
+      border-left: 4px solid #d88620;
+    }
+
+    footer {
+      background: #191d21;
+      color: #fff;
+      padding: 45px 20px 25px;
+    }
+
+    .footer-content {
+      max-width: 1180px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+    }
+
+    footer h3 {
+      margin-bottom: 15px;
+    }
+
+    footer p,
+    footer li {
+      color: #b8bec4;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer a {
+      color: #b8bec4;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    .copyright {
+      max-width: 1180px;
+      margin: 35px auto 0;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      color: #8f989f;
+      font-size: 13px;
+    }
+
+    @media (max-width: 800px) {
+
+      nav {
+        display: none;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .about,
+      .cards,
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+
+      .highlight {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
+  <div class="navbar">
 
-<h1>Idirlei Candido Mauro</h1>
+    <div class="logo">
+      <div class="logo-icon">🏗</div>
+      <span>Idirlei Candido Mauro</span>
+    </div>
 
-<nav>
-<a href="index.html">Início</a>
-<a href="politica-de-privacidade.html">Política de Privacidade</a>
-</nav>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#empresa">Empresa</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#privacidade">Privacidade</a>
+      <a href="#contato">Contato</a>
+    </nav>
 
+  </div>
 </header>
 
-<div class="hero">
 
-<h2>Obras e Serviços de Alvenaria</h2>
+<main>
 
-<p>
-Soluções em construção e serviços de alvenaria para diferentes projetos.
-</p>
+  <!-- HERO -->
 
-</div>
+  <section class="hero" id="inicio">
 
-<section>
+    <div class="hero-content">
 
-<h2>Quem Somos</h2>
+      <span class="tag">Construção • Alvenaria • Reformas</span>
 
-<p>
-A empresa <strong>53.263.933 Idirlei Candido Mauro</strong>,
-inscrita no CNPJ <strong>53.263.933/0001-38</strong>,
-foi fundada em <strong>19/12/2023</strong>, na cidade de
-<strong>Porto Alegre – RS</strong>.
-</p>
+      <h1>
+        Soluções em obras e serviços de alvenaria
+      </h1>
 
-<p>
-Sua atividade principal, conforme a Receita Federal, é
-<strong>43.99-1-03 - Obras de alvenaria</strong>.
-Sua situação cadastral é <strong>Ativa</strong>.
-</p>
+      <p>
+        Atuação voltada à execução de obras de alvenaria,
+        reformas e serviços relacionados à construção civil,
+        com foco em organização e qualidade na execução.
+      </p>
 
-<p>
-A empresa atua na realização de obras e serviços de alvenaria,
-buscando oferecer soluções eficientes, organização e qualidade
-em cada serviço realizado.
-</p>
+      <a href="#servicos" class="button">
+        Conheça nossos serviços
+      </a>
 
-</section>
+    </div>
 
-<section>
+  </section>
 
-<h2>Nossos Serviços</h2>
 
-<div class="grid">
+  <!-- EMPRESA -->
 
-<div class="card">
-<h3>Obras de Alvenaria</h3>
-<p>
-Execução de serviços de alvenaria para diferentes tipos de obras
-e projetos.
-</p>
-</div>
+  <section id="empresa">
 
-<div class="card">
-<h3>Construção</h3>
-<p>
-Serviços voltados à construção e execução de estruturas e ambientes.
-</p>
-</div>
+    <div class="about">
 
-<div class="card">
-<h3>Reformas</h3>
-<p>
-Soluções para reformas, adequações e melhorias em ambientes.
-</p>
-</div>
+      <div class="about-image">
 
-<div class="card">
-<h3>Acabamentos</h3>
-<p>
-Serviços complementares para proporcionar melhor acabamento
-e qualidade às obras.
-</p>
-</div>
+        <img
+          src="https://images.unsplash.com/photo-1590644365607-1c5a2c4d2b7b?auto=format&fit=crop&w=1000&q=80"
+          alt="Obra de construção civil">
 
-</div>
+      </div>
 
-</section>
+      <div class="about-text">
 
-<section>
+        <h2>Sobre a empresa</h2>
 
-<h2>Nossos Pilares</h2>
+        <p>
+          A empresa
+          <strong>53.263.933 Idirlei Candido Mauro</strong>
+          atua no segmento de construção civil, com atividade
+          principal voltada à execução de obras de alvenaria.
+        </p>
 
-<div class="grid">
+        <p>
+          Fundada em 19 de dezembro de 2023, a empresa está
+          localizada na cidade de Porto Alegre, no estado do
+          Rio Grande do Sul.
+        </p>
 
-<div class="card">
-<h3>Missão</h3>
-<p>
-Realizar serviços de alvenaria com qualidade, eficiência e
-responsabilidade.
-</p>
-</div>
+        <div class="company-info">
 
-<div class="card">
-<h3>Visão</h3>
-<p>
-Ser reconhecida pela qualidade dos serviços e pelo compromisso
-com cada projeto.
-</p>
-</div>
+          <div>
+            <strong>CNPJ:</strong>
+            53.263.933/0001-38
+          </div>
 
-<div class="card">
-<h3>Valores</h3>
-<p>
-Responsabilidade, qualidade, organização e compromisso com o cliente.
-</p>
-</div>
+          <div>
+            <strong>Data de fundação:</strong>
+            19/12/2023
+          </div>
 
-</div>
+          <div>
+            <strong>Localização:</strong>
+            Porto Alegre - RS
+          </div>
 
-</section>
+          <div>
+            <strong>Atividade principal:</strong>
+            43.99-1-03 - Obras de alvenaria
+          </div>
+
+          <div>
+            <strong>Situação cadastral:</strong>
+            Ativa
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SERVIÇOS -->
+
+  <section class="services" id="servicos">
+
+    <div class="services-inner">
+
+      <div class="section-title">
+
+        <span>Nossa atuação</span>
+
+        <h2>Serviços e soluções</h2>
+
+      </div>
+
+      <div class="cards">
+
+        <div class="card">
+
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+              alt="Obras de alvenaria">
+          </div>
+
+          <div class="card-content">
+
+            <h3>Obras de Alvenaria</h3>
+
+            <p>
+              Serviços relacionados à execução de paredes,
+              estruturas e demais trabalhos de alvenaria.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="card">
+
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+              alt="Reformas e construção">
+          </div>
+
+          <div class="card-content">
+
+            <h3>Reformas</h3>
+
+            <p>
+              Serviços de reforma e adequação de ambientes,
+              conforme as necessidades de cada projeto.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="card">
+
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+              alt="Construção civil">
+          </div>
+
+          <div class="card-content">
+
+            <h3>Construção Civil</h3>
+
+            <p>
+              Soluções para serviços de construção e apoio
+              à execução de projetos e obras.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- DESTAQUE -->
+
+  <section id="contato">
+
+    <div class="highlight">
+
+      <div>
+
+        <h2>Planejando uma obra?</h2>
+
+        <p>
+          Conheça nossa área de atuação e encontre soluções
+          para serviços de alvenaria e construção.
+        </p>
+
+      </div>
+
+      <a href="#empresa" class="button">
+        Conheça a empresa
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- POLÍTICA DE PRIVACIDADE -->
+
+  <section class="privacy" id="privacidade">
+
+    <div class="privacy-content">
+
+      <h2>Política de Privacidade</h2>
+
+      <div class="privacy-update">
+        Última atualização: 11 de agosto de 2026
+      </div>
+
+      <p>
+        A empresa
+        <strong>53.263.933 Idirlei Candido Mauro</strong>,
+        inscrita no CNPJ sob nº
+        <strong>53.263.933/0001-38</strong>, valoriza a privacidade
+        e a proteção dos dados pessoais de seus clientes e visitantes.
+      </p>
+
+      <p>
+        Esta Política de Privacidade apresenta informações sobre
+        o tratamento de dados pessoais eventualmente fornecidos
+        por meio deste site.
+      </p>
+
+
+      <h3>1. Dados que podem ser coletados</h3>
+
+      <p>
+        Dependendo da utilização dos canais disponibilizados no site,
+        poderão ser fornecidos dados como nome, telefone, e-mail e
+        outras informações necessárias para atendimento ou comunicação.
+      </p>
+
+
+      <h3>2. Finalidade do tratamento</h3>
+
+      <p>
+        Os dados eventualmente fornecidos poderão ser utilizados para
+        responder solicitações, prestar informações, realizar
+        atendimento e manter comunicação relacionada aos serviços
+        oferecidos pela empresa.
+      </p>
+
+
+      <h3>3. Compartilhamento de informações</h3>
+
+      <p>
+        A empresa não comercializa dados pessoais. As informações
+        poderão ser compartilhadas quando necessário para a execução
+        de serviços, cumprimento de obrigações legais ou atendimento
+        de solicitações legítimas das autoridades competentes.
+      </p>
+
+
+      <h3>4. Segurança dos dados</h3>
+
+      <p>
+        São adotadas medidas razoáveis para proteger os dados pessoais
+        contra acessos não autorizados, perda, alteração, divulgação
+        ou utilização indevida.
+      </p>
+
+
+      <h3>5. Cookies</h3>
+
+      <p>
+        Este site poderá utilizar cookies e tecnologias semelhantes
+        para melhorar a experiência de navegação, analisar o
+        funcionamento do site e disponibilizar determinados recursos.
+      </p>
+
+
+      <h3>6. Sites de terceiros</h3>
+
+      <p>
+        O site poderá conter links para páginas externas. A empresa
+        não é responsável pelas políticas de privacidade ou práticas
+        de proteção de dados adotadas por terceiros.
+      </p>
+
+
+      <h3>7. Direitos dos titulares</h3>
+
+      <p>
+        O titular dos dados poderá exercer, quando aplicável,
+        os direitos previstos na legislação de proteção de dados,
+        incluindo solicitações relacionadas ao acesso, correção,
+        atualização ou eliminação de dados, observadas as hipóteses
+        legais de conservação.
+      </p>
+
+
+      <h3>8. Alterações nesta política</h3>
+
+      <p>
+        Esta Política de Privacidade poderá ser atualizada
+        periodicamente para refletir alterações nos serviços,
+        na legislação ou nas práticas adotadas pela empresa.
+      </p>
+
+
+      <div class="privacy-box">
+
+        <strong>Responsável:</strong>
+
+        <p>
+          Idirlei Candido Mauro<br>
+          CNPJ: 53.263.933/0001-38<br>
+          Porto Alegre - Rio Grande do Sul
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- RODAPÉ -->
 
 <footer>
 
-© 2025 Idirlei Candido Mauro • CNPJ 53.263.933/0001-38
+  <div class="footer-content">
 
-<br><br>
+    <div>
 
-<a href="politica-de-privacidade.html">
-Política de Privacidade
-</a>
+      <h3>Idirlei Candido Mauro</h3>
+
+      <p>
+        Obras de alvenaria e serviços relacionados à construção civil.
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h3>Empresa</h3>
+
+      <ul>
+        <li>CNPJ: 53.263.933/0001-38</li>
+        <li>Porto Alegre - RS</li>
+        <li>Situação: Ativa</li>
+      </ul>
+
+    </div>
+
+
+    <div>
+
+      <h3>Links</h3>
+
+      <ul>
+
+        <li>
+          <a href="#inicio">Início</a>
+        </li>
+
+        <li>
+          <a href="#empresa">Empresa</a>
+        </li>
+
+        <li>
+          <a href="#servicos">Serviços</a>
+        </li>
+
+        <li>
+          <a href="#privacidade">
+            Política de Privacidade
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+
+  <div class="copyright">
+
+    © 2026 Idirlei Candido Mauro.
+    Todos os direitos reservados.
+
+  </div>
 
 </footer>
 
 </body>
 </html>
+```
